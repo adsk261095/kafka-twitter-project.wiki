@@ -50,10 +50,12 @@ This module has ElasticSearchConsumer.java file, which has kafka client consumer
 Topics:
 
 -> Main topic to which twitter producer is writting tweets is : **twitter-tweets**
+
 -> Kafka topic to which filtered records are being written and those tweets are being send to Elastic search by Kafka consumer is : **important-tweets**
 
 
 Consumer Group ID : **kafka-elastic-search**
+
 kafka-streams Application ID : **kafka-streams-twitter-1**
 
 
@@ -62,6 +64,10 @@ In this project I am dumping the filtered tweets into an open source **Elastic S
 Since in this project I am using kafka standalone cluster on my local machine so by defalut it comes with just a single Broker inside the kafka cluster.
 So all the topics that we create and their resepective parition will reside on the same single broker with the defalut replication factor for the topics set to 1.
 So this kind of a system is good for learning and skill enhancement purpose but it is not used in a real world scenario, since it in not fault tolerant.
+
+Below image shows the basic architecture and data flow in the real-time system.
+
+![kafka-twitter-project-architecture](https://github.com/adsk261095/kafka-twitter-project/blob/master/kafka-twitter-project-architecture.png)
 
 
 
